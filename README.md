@@ -16,7 +16,7 @@ A guarded front door. A destructive operation that found another route. Read the
 [Illustrated PDF](posts/001-queue/issue.pdf) · [Comic 1](posts/001-queue/social-comic-1.png) · [Comic 2](posts/001-queue/social-comic-2.png)
 
 **[002 — Wireshark: The Measuring Tape That Lied](posts/002-measuring-tape/README.md)**  
-Wireshark · CVE-2026-76887 · Public review edition · November 2, 2026
+Wireshark · CVE-2026-76887 · Published November 2, 2026
 
 The counter wrapped. The shipment didn’t. A comic about shared packet reassembly, a heap overflow, and the analyzer that crashed. The scan imagery depicts the documented DICOM route.
 
