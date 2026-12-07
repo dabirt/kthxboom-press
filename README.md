@@ -36,4 +36,11 @@ The paperwork was immaculate. The identity check was more of a vibe. A three-pan
 
 [Illustrated PDF](posts/007-certificate/issue.pdf) · [Comic 1](posts/007-certificate/social-comic-1.png) · [Comic 2](posts/007-certificate/social-comic-2.png) · [Comic 3](posts/007-certificate/social-comic-3.png)
 
+**[006 — OmniFaces: The Identifier That Was Trusted](posts/006-identifier/README.md)**  
+OmniFaces · CVE-2026-102695 · High (8.2 on CVSS 3.1) · Published December 7, 2026
+
+The ticket looked official. The printing press was right behind him. One flaw, three consequences for an affected web app.
+
+[Illustrated PDF](posts/006-identifier/issue.pdf) · [Comic 1](posts/006-identifier/social-comic-1.png) · [Comic 2](posts/006-identifier/social-comic-2.png) · [Comic 3](posts/006-identifier/social-comic-3.png)
+
 Other issues remain in preparation.
