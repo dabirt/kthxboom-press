@@ -1,6 +1,6 @@
 # KTHXBOOM! Press
 
-Independent security research and illustrated engineering stories by Dan Birtwhistle.
+Independent security research and illustrated engineering stories by [Daniel Birtwhistle](AUTHOR.md), also known as Dan Birtwhistle ([@dabirt](https://github.com/dabirt)).
 
 ## The Agentic Bug Files
 
