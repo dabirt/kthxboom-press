@@ -4,7 +4,7 @@ I’m Daniel Birtwhistle. I go by [Dan Birtwhistle](https://www.rsaconference.co
 
 My work in medical technology has taken me from software engineering to leading product security architecture and assessment teams. In my independent research, I look for assumptions in software that stop holding under real-world conditions. I use traditional analysis and AI-assisted tools, validate the findings myself and work with maintainers on disclosure and fixes.
 
-[Professional background on LinkedIn](https://www.linkedin.com/in/danbirtwhistle/) · [RSA Conference speaker profile](https://www.rsaconference.com/experts/dan-birtwhistle) · [Patent example in diabetes care](https://patents.google.com/patent/US11710557B2/en)
+[ORCID iD 0009-0002-3136-2154](https://orcid.org/0009-0002-3136-2154) · [Professional background on LinkedIn](https://www.linkedin.com/in/danbirtwhistle/) · [RSA Conference speaker profile](https://www.rsaconference.com/experts/dan-birtwhistle) · [Patent example in diabetes care](https://patents.google.com/patent/US11710557B2/en)
 
 ## The Agentic Bug Files
 
